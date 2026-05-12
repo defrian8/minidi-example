@@ -1,0 +1,10 @@
+### POST request
+POST http://localhost:8080/v1/asset
+Content-Type: application/json
+
+{
+   "name": "sample asset",
+   "price": 1000,
+   "quantity": 1,
+   "category" : "category"
+  }
